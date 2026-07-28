@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Smart Habit Manager
 
 A modern mobile application developed using **React Native**, **Expo**, and **TypeScript** to help users build and maintain positive daily habits. The application allows users to create, manage, and track habits while monitoring their daily progress through an attractive and responsive user interface.
@@ -322,3 +323,6 @@ Smart Habit Manager is a complete habit-tracking application that demonstrates m
 **Language:** TypeScript
 
 **Status:** Completed
+=======
+# Smart-Habit-Manager
+>>>>>>> 14c6cc212dd33ad664437a020bf6b879c6ab0204
